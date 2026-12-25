@@ -49,3 +49,14 @@
 - retoc（IoStore 打包工具）：https://github.com/trumank/retoc
 - 上次成功产物：https://github.com/liuyuze0721-art/silver-city-mod
 - 坐骑换皮 mod：https://gamebanana.com/mods/761445 , https://gamebanana.com/mods/761715
+
+
+## 选定模型（用户指定）
+
+- **九号 Q70C（Ninebot Q70C，柠檬黄）**，静态模型
+- 来源仓库：https://github.com/jaden20030518-lgtm/scooter-models-nxt2025-q70c
+- GLB（22.5MB）：https://github.com/jaden20030518-lgtm/scooter-models-nxt2025-q70c/blob/main/Ninebot_Q70C/Ninebot_Q70C_Refined.glb
+- Blender 工程（2.8MB）：https://github.com/jaden20030518-lgtm/scooter-models-nxt2025-q70c/blob/main/Ninebot_Q70C/Ninebot_Q70C_Refined.blend
+- 完整成果包：https://github.com/jaden20030518-lgtm/scooter-models-nxt2025-q70c/releases/download/v0.1.1/scooter-models-v0.1.1.zip
+- 备注：模型没有写许可证，本地自用即可；想改成黑色，在 Blender 里把车壳材质改黑/换贴图即可
+- 参考预览图：仓库里 `q70c_hero.png`、`q70c_side.png`
